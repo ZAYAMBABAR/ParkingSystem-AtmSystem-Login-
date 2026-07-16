@@ -75,15 +75,6 @@ Your card is blocked 🚫
 * Arithmetic Operations
 * Basic Banking Logic
 
-##  Future Improvements
-
-* Store multiple users with different PINs and balances.
-* Allow deposits as well as withdrawals.
-* Add options to check balance, transfer money, and change the PIN.
-* Store account information in a database such as SQLite or PostgreSQL.
-* Record transaction history.
-* Hide the PIN while typing using the `getpass` module.
-* Add a graphical user interface (GUI) using Tkinter or PyQt.
 
 ##  Author
 
