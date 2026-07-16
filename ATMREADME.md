@@ -76,6 +76,5 @@ Your card is blocked 🚫
 * Basic Banking Logic
 
 
-##  Author
 
 Created as a beginner Python project to practice conditional statements, user authentication, balance management, and basic banking operations.
