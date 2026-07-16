@@ -86,14 +86,7 @@ Program Closed
 * Basic Error Handling
 * Program Flow Control
 
-## Future Improvements
 
-* Add vehicle number/registration.
-* Save parking records to a file or database.
-* Record entry and exit times automatically.
-* Calculate fees using real timestamps instead of manually entering hours.
-* Add a graphical user interface (GUI) using Tkinter or PyQt.
-* Store daily reports for future reference.
 
 ##  Author
 
