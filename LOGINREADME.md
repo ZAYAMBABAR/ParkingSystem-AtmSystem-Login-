@@ -69,15 +69,6 @@ The current code has a small logic issue:
 
 These improvements will make the login system work as intended.
 
-##  Future Improvements
-
-* Allow multiple login attempts.
-* Hide the password while typing using the `getpass` module.
-* Store usernames and passwords in a database.
-* Encrypt passwords using password hashing.
-* Add user registration.
-* Create a graphical user interface (GUI) using Tkinter or PyQt.
-* Build a web-based login system using Flask or Django.
 
 ##  Author
 
